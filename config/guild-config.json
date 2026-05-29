@@ -1,0 +1,19 @@
+{
+  "default": {
+    "ticketsCategoryId": "",
+    "archiveCategoryId": "",
+    "orderChannelId": "",
+    "rulesChannelId": "",
+    "priceChannelId": "",
+    "portfolioChannelId": "",
+    "howToOrderChannelId": "",
+    "reviewsChannelId": "",
+    "orderStatusChannelId": "",
+    "ticketsLogChannelId": "",
+    "paymentsLogChannelId": "",
+    "readyOrdersChannelId": "1506346323278954686",
+    "adminRoleIds": ["1506676469882159155"],
+    "managerRoleIds": ["1506629861056315546"],
+    "editorRoleIds": ["1506629697042387054"]
+  }
+}
